@@ -34,6 +34,3 @@ jobs:
           plugin_languages_details: percentage
           plugin_languages_limit: 8
           plugin_languages_ignored: blade, shell, html
-
-          plugin_lines: yes
-          plugin_lines_sections: base
