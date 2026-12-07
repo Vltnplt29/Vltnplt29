@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://vltnplt29.github.io/Portfolio/"><b>Portfolio</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://praxcard.com"><b>praxcard.com</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://finwise.trade"><b>finwise.trade</b></a>&nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/valentin-philippart/"><b>LinkedIn</b></a>
